@@ -1,1 +1,0 @@
-# Staj-uygulamasi-1
